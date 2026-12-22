@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Per te ❤️</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+            font-family: 'Georgia', serif;
+            text-align: center;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            max-width: 400px;
+            width: 90%;
+        }
+
+        .heart {
+            font-size: 50px;
+            animation: heartbeat 1.5s infinite;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        @keyframes heartbeat {
+            0% { transform: scale(1); }
+            25% { transform: scale(1.1); }
+            50% { transform: scale(1); }
+            75% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        h1 {
+            color: #d6336c;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #555;
+            font-size: 16px;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: #e64980;
+            color: white;
+            text-decoration: none;
+            font-size: 18px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(230, 73, 128, 0.4);
+            transition: transform 0.2s, background-color 0.2s, box-shadow 0.2s;
+        }
+
+        .btn:hover {
+            background-color: #d6336c;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(214, 51, 108, 0.6);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="heart">💌</div>
+        <h1>Ho scritto questo per te, perche vedevo la necessità.</h1>
+        <p>Quando sei pronta, clicca il pulsante qui sotto per leggere cio.</p>
+        
+        <!-- SOSTITUISCI IL LINK QUI SOTTO CON QUELLO DEL TUO GOOGLE DOC -->
+        <a href="https://docs.google.com/document/d/1GsbxqCgKt6djFyXAOS8Ib8GZbtk8a83BmqjsehhLGG0/edit?usp=sharing" target="_blank" class="btn">
+            Apri la lettera
+        </a>
+    </div>
+
+</body>
+</html>
